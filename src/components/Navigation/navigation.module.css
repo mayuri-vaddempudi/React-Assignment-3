@@ -1,0 +1,18 @@
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    background-color: #004aad;
+    padding: 15px 0;
+}
+
+.navItem {
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+    transition: color 0.3s ease;
+}
+
+.navItem:hover {
+    color: #ffd700;
+}
